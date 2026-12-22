@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://honey-engineering-workshop.vercel.app/sitemap.xml
