@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://honey-engineering-workshop.vercel.app/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url><loc>https://honey-engineering-workshop.vercel.app/</loc><image:image><image:loc>https://honey-engineering-workshop.vercel.app/images/owner-helu-mia.jpg</image:loc><image:title>Helu Mridha মোঃ হেলু মৃধা Honey Engineering Workshop Sarail</image:title></image:image><image:image><image:loc>https://honey-engineering-workshop.vercel.app/images/workshop.jpg</image:loc><image:title>Honey Engineering Workshop হানী ইঞ্জিনিয়ারিং ওয়ার্কশপ সরাইল</image:title></image:image><image:image><image:loc>https://honey-engineering-workshop.vercel.app/images/logo.png</image:loc><image:title>Honey Engineering Workshop logo</image:title></image:image></url>
 <url><loc>https://honey-engineering-workshop.vercel.app/catalog.html</loc></url>
 <url><loc>https://honey-engineering-workshop.vercel.app/gallery.html</loc></url>
 <url><loc>https://honey-engineering-workshop.vercel.app/contact.html</loc></url>
